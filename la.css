@@ -1,0 +1,13 @@
+body {
+    color:  black;
+    background-color: white;
+}
+p {
+    color: red;
+}
+p#unico{
+    color:orange;
+}
+h1 {
+    color: blue;
+}
